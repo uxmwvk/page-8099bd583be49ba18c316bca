@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1fdd9e6d3286fa336ce84754",
+  "owner": "uxmwvk",
+  "repo": "page-8099bd583be49ba18c316bca",
+  "title": "YoozPanel",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8099bd583be49ba18c316bca",
+      "a": "YoozPanel",
+      "b": "2027官方最新地址导航",
+      "entity": "YoozPanel",
+      "brand": "YoozPanel",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6ac4b5f3bc3777105e9d1947d836a33e13174a6d2a57486192f9517c34495f54",
+      "content": {
+        "primary_entity": "YoozPanel",
+        "keyword1": "YoozPanel",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择适配客户端，订阅导入与节点切换更顺手。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，按客户端文档配置订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，按设备接入",
+          "AI_DESCRIPTION": "，围绕设备数量、订阅周期与线路类型提供三档选择，基础版适合手机与笔记本轻度使用，旗舰版面向多设备与流媒体、游戏场景，团队版满足小型办公组网。按年付可减少续费频次，套餐内流量与在线设备数逐级提升，依客户端文档即可完成订阅配置。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和线路类型三个角度挑选合适套餐。",
+          "AI_FEATURES_TITLE": "选套餐看这三点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台，旗舰版 5 台，团队版 20 台，按常用设备数选择。",
+          "AI_FEATURE_TITLE_1": "同时在线设备",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB 三档月流量，按用量与场景匹配。",
+          "AI_FEATURE_TITLE_2": "每月流量额度",
+          "AI_FEATURE_TEXT_3": "旗舰队含 IPLC 专线游戏优化，团队版提供 VIP 高带宽节点。",
+          "AI_FEATURE_TITLE_3": "线路与加速",
+          "AI_GUIDE_INTRO": "按需求选定套餐，核对设备适配，再按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "YoozPanel 提供基础版、旗舰版与团队版三档海外加速套餐，覆盖 3 至 20 台设备与 100GB 至 1000GB 月流量。按年付更省续费精力，旗舰版加入流媒体解锁与 IPLC 专线游戏优化，团队版适合多人协同办公。",
+          "AI_HERO_SUBTITLE": "三档套餐覆盖多设备加速",
+          "AI_HIGHLIGHT_1": "基础版每月 ¥15，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月 ¥35，IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版每月 ¥85，支持 20 台设备",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数与线路上逐级提升，可按月付或年付对比。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与月流量需求，在基础版、旗舰版、团队版中挑一档。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "确认操作系统与客户端种类，核对套餐支持的在线设备数量。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "安装对应客户端，按文档填入订阅信息，保存后选择节点启用。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "YoozPanel 多设备加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐之间的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版侧重少量设备与轻度流量，旗舰版增加 IPLC 专线和流媒体解锁，团队版提供更高带宽与更多设备数。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版允许 3 台设备同时在线，旗舰版为 5 台，团队版可支持 20 台设备。超出数量时需先断开其他设备。",
+          "AI_FAQ_QUESTION_3": "年付价格如何计算？",
+          "AI_FAQ_ANSWER_3": "基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元，相当于按月付费的十个月价格。",
+          "AI_FAQ_QUESTION_4": "如何在不同客户端导入订阅？",
+          "AI_FAQ_ANSWER_4": "每个平台有对应的客户端，在客户端内找到订阅导入入口，粘贴订阅链接后更新节点列表即可。",
+          "AI_FAQ_QUESTION_5": "流量用完后怎么办？",
+          "AI_FAQ_ANSWER_5": "当月流量耗尽后可在账户内升级套餐或等待下个计费周期重置，具体可在购买页面查看当前用量。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "shilongjob.cn",
+    "host": "shilongjob.cn"
+  },
+  "file_hashes": {
+    "index.html": "95debd1da140a8ada3d4f88dfed0903b5a5f153610c3114a3cdaa107bdc2687c",
+    "sitemap.xml": "733e4ea8e8af5ae3b5be7e73485375c032bbe2bf415a606a7d104febc526a4f8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "61b191c9d19da4dc910b61b0c7918b2d15aa26a1cf21e09e42ed5d930cdead17",
+    "robots.txt": "4365ddc1fd153cbc2125e7ef85d141cade068a47b0b2aa37a236efa0b392eed9",
+    "6ebee604455a5a1cddeaa241318da75a.txt": "451583cd470eaf248f0913577ffaf81067ac0ccfe4c31381614072b8a9e3db57"
+  },
+  "revision": "a1741b8708857adb467f0f9a7ded3263f90243d0c6b0dad4f0e1436397a1ac6c"
+}
